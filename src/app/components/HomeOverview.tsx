@@ -52,12 +52,11 @@ export function HomeOverview() {
           </div>
 
           <div className="relative z-10 mx-auto w-full max-w-sm">
-            <div className="absolute inset-0 rounded-[2rem] bg-gradient-to-br from-primary/20 via-primary/10 to-transparent blur-2xl" />
-            <div className="relative overflow-hidden rounded-[2rem] border border-border bg-card/40 p-3 shadow-2xl backdrop-blur-xl transition-all duration-300">
+            <div className="relative overflow-hidden rounded-[2rem] border border-border bg-card/10 p-4 shadow-2xl backdrop-blur-xl transition-all duration-500 hover:scale-[1.02] group/book">
               <img
-                src="/oxford-word-skills-intermediate.jpg"
+                src="book.png"
                 alt="Oxford Word Skills Intermediate book cover"
-                className="block h-full w-full rounded-[1.4rem] object-cover shadow-2xl dark:opacity-90"
+                className="block h-full w-full rounded-[1rem] object-contain shadow-2xl transition-transform duration-500 group-hover/book:rotate-2 group-hover/book:scale-105"
               />
             </div>
           </div>
